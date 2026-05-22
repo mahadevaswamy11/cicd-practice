@@ -1,0 +1,9 @@
+Build_car:
+  image: alpine
+  script:
+    - echo "pipeline"
+    - mkdir Build_car
+    - cd Build_car
+    - touch car.txt
+    - echo "first" > car.txt
+    - cat car.txt 
